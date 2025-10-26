@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PetBem - Agendamento</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="container">
+    <a href="index.html" class="logo"><div class="mark">PB</div>PetBem</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="sobre.html">Sobre Nós</a>
+      <a href="servicos.html">Serviços</a>
+      <a href="agendamento.html" class="active">Agendamento</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <h2>Agendamento</h2>
+  <form id="form-agendamento">
+    <label>Nome do dono</label>
+    <input id="dono" type="text" required>
+
+    <label>Nome do pet</label>
+    <input id="pet" type="text" required>
+
+    <label>Tipo de serviço</label>
+    <select id="servico" required>
+      <option value="">Selecione</option>
+      <option>Banho Completo</option>
+      <option>Tosa</option>
+      <option>Vacinação</option>
+      <option>Check-up</option>
+    </select>
+
+    <label>Data e hora</label>
+    <input id="data" type="datetime-local" required>
+
+    <label>Contato</label>
+    <input id="contato" type="tel" placeholder="(11) 9 9999-9999" required>
+
+    <button class="btn btn-primary" type="submit">Agendar</button>
+  </form>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div>Rua Exemplo, 123 — Centro<br>(11) 9 9999-9999</div>
+    <div>Instagram | WhatsApp</div>
+  </div>
+</footer>
+</body>
+</html>
